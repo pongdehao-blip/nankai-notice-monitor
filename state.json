@@ -23815,7 +23815,7 @@
       "notice_id": "jwc:article:607906",
       "type": "NEW",
       "detected_at": "2026-11-30T06:42:22.553696+00:00",
-      "reported_at": null,
+      "reported_at": "2026-11-30T06:42:22.553696+00:00",
       "title": "南开大学2026天津市“青少年科创计划” 入选学员名单公示",
       "publish_date": "2026-11-30"
     }
@@ -66214,9 +66214,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-11-30",
-    "last_success_at": "2026-11-30T05:42:20.763379+00:00",
+    "last_success_at": "2026-11-30T06:42:22.553696+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-11-30T05:42:20.763379+00:00"
+    "last_attempt_at": "2026-11-30T06:42:22.553696+00:00"
   },
   "incidents": {}
 }
