@@ -23785,7 +23785,7 @@
       "notice_id": "nkzbb:url:99dc6b8aa29b19745fd41a94686837ceb34c88dc9f30e1f054823eb4cdd738eb",
       "type": "NEW",
       "detected_at": "2026-11-30T05:42:20.763379+00:00",
-      "reported_at": null,
+      "reported_at": "2026-11-30T05:42:20.763379+00:00",
       "title": "南开大学党委网络安全和信息化办公室网络安全态势感知设备采购项目（GC-HGX261113）中标公告",
       "publish_date": "2026-11-30"
     }
@@ -66183,10 +66183,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-11-29",
-    "last_success_at": "2026-11-28T16:42:19.954327+00:00",
+    "last_success_date": "2026-11-30",
+    "last_success_at": "2026-11-30T05:42:20.763379+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-11-28T16:42:19.954327+00:00"
+    "last_attempt_at": "2026-11-30T05:42:20.763379+00:00"
   },
   "incidents": {}
 }
