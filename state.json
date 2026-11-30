@@ -23905,7 +23905,7 @@
       "notice_id": "nkzbb:url:cc4e41eb0edb9ad447593344d04a233400642c9a3880e7e6fd85a416817be8dc",
       "type": "NEW",
       "detected_at": "2026-11-30T15:42:23.515074+00:00",
-      "reported_at": null,
+      "reported_at": "2026-11-30T15:42:23.515074+00:00",
       "title": "南开大学博物馆（津南校区思源堂）室内装修及布展工程采购项目（项目编号：NK2026G053）成交公告",
       "publish_date": "2026-11-30"
     }
@@ -66304,9 +66304,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-11-30",
-    "last_success_at": "2026-11-30T10:42:21.905026+00:00",
+    "last_success_at": "2026-11-30T15:42:23.515074+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-11-30T10:42:21.905026+00:00"
+    "last_attempt_at": "2026-11-30T15:42:23.515074+00:00"
   },
   "incidents": {}
 }
