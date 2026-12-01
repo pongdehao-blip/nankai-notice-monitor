@@ -24073,7 +24073,7 @@
       "notice_id": "nkzbb:url:43a8411af52afa638a277a79ea3b451a098de22108277312f93f89caaf9b65ff",
       "type": "NEW",
       "detected_at": "2026-12-01T10:42:21.836765+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-01T10:42:21.836765+00:00",
       "title": "南开大学电力增容更新改造项目施工工程（八里台校区）(项目编号：NK2026G051）更正公告",
       "publish_date": "2026-12-01"
     }
@@ -66472,9 +66472,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-01",
-    "last_success_at": "2026-12-01T09:42:21.449007+00:00",
+    "last_success_at": "2026-12-01T10:42:21.836765+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-01T09:42:21.449007+00:00"
+    "last_attempt_at": "2026-12-01T10:42:21.836765+00:00"
   },
   "incidents": {}
 }
