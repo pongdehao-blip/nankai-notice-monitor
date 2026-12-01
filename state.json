@@ -23995,7 +23995,7 @@
       "notice_id": "physics:article:607640",
       "type": "UPDATED",
       "detected_at": "2026-12-01T07:42:21.928648+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-01T07:42:21.928648+00:00",
       "title": "2027年第一批次“申请-考核”制博士研究生综合考核安排",
       "publish_date": "2026-11-26"
     },
@@ -24004,7 +24004,7 @@
       "notice_id": "physics:article:607640",
       "type": "UPDATED",
       "detected_at": "2026-12-01T07:42:21.928648+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-01T07:42:21.928648+00:00",
       "title": "2027年第一批次“申请-考核”制博士研究生综合考核安排",
       "publish_date": "2026-11-26"
     },
@@ -24013,7 +24013,7 @@
       "notice_id": "nkzbb:url:2c9f578643f614629e627b289d4df3013cbb9c186d209fbb46b87662f177ed04",
       "type": "NEW",
       "detected_at": "2026-12-01T07:42:21.928648+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-01T07:42:21.928648+00:00",
       "title": "南开大学党委网络安全和信息化办公室Web应用防火墙采购项目（NK2026H087N）中标公告",
       "publish_date": "2026-12-01"
     }
@@ -66412,9 +66412,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-01",
-    "last_success_at": "2026-12-01T03:42:23.403328+00:00",
+    "last_success_at": "2026-12-01T07:42:21.928648+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-01T03:42:23.403328+00:00"
+    "last_attempt_at": "2026-12-01T07:42:21.928648+00:00"
   },
   "incidents": {}
 }
