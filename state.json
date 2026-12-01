@@ -23965,7 +23965,7 @@
       "notice_id": "physics:article:607984",
       "type": "NEW",
       "detected_at": "2026-12-01T03:42:23.403328+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-01T03:42:23.403328+00:00",
       "title": "【“开悟” 物理前沿讲座 （第240期）】超大规模有源像素阵列探测器的设计与实现",
       "publish_date": "2026-12-01"
     }
@@ -66364,9 +66364,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-01",
-    "last_success_at": "2026-12-01T02:42:23.535529+00:00",
+    "last_success_at": "2026-12-01T03:42:23.403328+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-01T02:42:23.535529+00:00"
+    "last_attempt_at": "2026-12-01T03:42:23.403328+00:00"
   },
   "incidents": {}
 }
