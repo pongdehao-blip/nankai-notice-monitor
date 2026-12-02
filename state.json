@@ -24124,7 +24124,7 @@
       "notice_id": "nkzbb:url:0a6a053231f4d9c0c0edba3bd227b0ecd033bc2c8758620e3965ae2dce37e5cd",
       "type": "NEW",
       "detected_at": "2026-12-02T06:42:21.220810+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-02T06:42:21.220810+00:00",
       "title": "南开大学大数据管理中心南开云中间件资源池扩容采购项目（NK2026H088N）中标公告",
       "publish_date": "2026-12-02"
     },
@@ -24133,7 +24133,7 @@
       "notice_id": "nkzbb:url:792dc5a07f1f9beb832d9cf2682cf5139410c04ba0ac7d09e49aa6f0c1b4bf8e",
       "type": "NEW",
       "detected_at": "2026-12-02T06:42:21.220810+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-02T06:42:21.220810+00:00",
       "title": "南开大学经济与社会发展研究院通用产业链智能决策平台采购项目 政府采购意向公开（第138批）",
       "publish_date": "2026-12-02"
     }
@@ -66531,10 +66531,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-01",
-    "last_success_at": "2026-12-01T10:42:21.836765+00:00",
+    "last_success_date": "2026-12-02",
+    "last_success_at": "2026-12-02T06:42:21.220810+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-01T10:42:21.836765+00:00"
+    "last_attempt_at": "2026-12-02T06:42:21.220810+00:00"
   },
   "incidents": {}
 }
