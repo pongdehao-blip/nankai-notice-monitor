@@ -24163,7 +24163,7 @@
       "notice_id": "jwc:article:608147",
       "type": "NEW",
       "detected_at": "2026-12-02T08:42:34.689307+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-02T08:42:34.689307+00:00",
       "title": "关于做好2026年秋季学期跨学院大类专业分流工作的通知",
       "publish_date": "2026-12-02"
     }
@@ -66562,18 +66562,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-02",
-    "last_success_at": "2026-12-02T06:42:21.220810+00:00",
+    "last_success_at": "2026-12-02T08:42:34.689307+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-02T06:42:21.220810+00:00"
+    "last_attempt_at": "2026-12-02T08:42:34.689307+00:00"
   },
-  "incidents": {
-    "J12:PARSE_ERROR": {
-      "source_id": "J12",
-      "status": "PARSE_ERROR",
-      "first_at": "2026-12-02T08:42:34.689307+00:00",
-      "last_at": "2026-12-02T08:42:34.689307+00:00",
-      "count": 1,
-      "recovered_at": null
-    }
-  }
+  "incidents": {}
 }
