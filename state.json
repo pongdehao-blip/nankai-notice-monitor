@@ -24286,7 +24286,7 @@
       "notice_id": "nkzbb:url:4d3b80b684928d814642927399c3a0d764003191a85457d05457d8baf9866bdf",
       "type": "NEW",
       "detected_at": "2026-12-02T11:42:22.240086+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-02T11:42:22.240086+00:00",
       "title": "南开大学后勤服务处留学生宿舍物业服务采购项目(NK2026F085)采购公告",
       "publish_date": "2026-12-02"
     },
@@ -24295,7 +24295,7 @@
       "notice_id": "nkzbb:url:da890e9657a71ca8451322bd2903b1c672971ad3c54a7afed52f2141ccc5a34f",
       "type": "NEW",
       "detected_at": "2026-12-02T11:42:22.240086+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-02T11:42:22.240086+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（四期）（NK2026Z009）更正公告",
       "publish_date": "2026-12-02"
     },
@@ -24304,7 +24304,7 @@
       "notice_id": "nkzbb:url:d3ceb5506f3371548c7dc228e5b055dd17aceba0366c3084dc77ad793cc953ec",
       "type": "NEW",
       "detected_at": "2026-12-02T11:42:22.240086+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-02T11:42:22.240086+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（五期）（NK2026Z011）更正公告",
       "publish_date": "2026-12-02"
     },
@@ -24313,7 +24313,7 @@
       "notice_id": "nkzbb:url:8df81e3301fcbffeb1e32e1bb08467fb55af19c45908239278479ad50bbbe54a",
       "type": "NEW",
       "detected_at": "2026-12-02T11:42:22.240086+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-02T11:42:22.240086+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（六期）（NK2026Z010）更正公告",
       "publish_date": "2026-12-02"
     }
@@ -66712,9 +66712,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-02",
-    "last_success_at": "2026-12-02T10:42:24.746376+00:00",
+    "last_success_at": "2026-12-02T11:42:22.240086+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-02T10:42:24.746376+00:00"
+    "last_attempt_at": "2026-12-02T11:42:22.240086+00:00"
   },
   "incidents": {}
 }
