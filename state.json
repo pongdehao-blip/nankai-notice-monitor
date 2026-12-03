@@ -24433,7 +24433,7 @@
       "notice_id": "nkzbb:url:b999e1b1041c5a1b9f0f0ea37f9aced2fad8b12173f26160871b18f44d0f9fbf",
       "type": "NEW",
       "detected_at": "2026-12-03T14:42:25.608387+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-03T14:42:25.608387+00:00",
       "title": "南开大学大数据管理中心八里台校区老图书馆弱电工程采购项目（NK2026G055）竞争性磋商公告",
       "publish_date": "2026-12-03"
     }
@@ -66832,9 +66832,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-03",
-    "last_success_at": "2026-12-03T10:42:21.502661+00:00",
+    "last_success_at": "2026-12-03T14:42:25.608387+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-03T10:42:21.502661+00:00"
+    "last_attempt_at": "2026-12-03T14:42:25.608387+00:00"
   },
   "incidents": {}
 }
