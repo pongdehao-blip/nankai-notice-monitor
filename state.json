@@ -24556,7 +24556,7 @@
       "notice_id": "nkzbb:url:379c8b2cb2b951f2381464d5c32581f33b89c238327f7b2b758504810e19d1d6",
       "type": "NEW",
       "detected_at": "2026-12-04T10:42:23.723793+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-04T10:42:23.723793+00:00",
       "title": "南开大学津南校区学生公寓（二期）项目施工（NK2026G046）招标公告",
       "publish_date": "2026-12-04"
     },
@@ -24565,7 +24565,7 @@
       "notice_id": "nkzbb:url:c1d8a6fe6fa7246c2c3cbc05d6f502e6b333bdbd960334d2148ec91287e8bd98",
       "type": "NEW",
       "detected_at": "2026-12-04T10:42:23.723793+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-04T10:42:23.723793+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（七期）（NK2026Z013）公开招租公告",
       "publish_date": "2026-12-04"
     },
@@ -24574,7 +24574,7 @@
       "notice_id": "nkzbb:url:e18bb64e1c7a59131c320a79b28463547bb1aa843b2d3b96b2e18419e14782a1",
       "type": "NEW",
       "detected_at": "2026-12-04T10:42:23.723793+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-04T10:42:23.723793+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（八期）(NK2026Z012)公开招租公告",
       "publish_date": "2026-12-04"
     },
@@ -24583,7 +24583,7 @@
       "notice_id": "nkzbb:url:df87a594067ec4f7f3dd0d42fec07371d06c742acebb0c24fc6f02deae9188a2",
       "type": "NEW",
       "detected_at": "2026-12-04T10:42:23.723793+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-04T10:42:23.723793+00:00",
       "title": "南开大学文学院人文互动高密度多模态脑功能超扫描平台采购项目（项目编号：NK2026H094N）中标公告",
       "publish_date": "2026-12-04"
     }
@@ -66982,9 +66982,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-04",
-    "last_success_at": "2026-12-04T09:42:22.972196+00:00",
+    "last_success_at": "2026-12-04T10:42:23.723793+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-04T09:42:22.972196+00:00"
+    "last_attempt_at": "2026-12-04T10:42:23.723793+00:00"
   },
   "incidents": {}
 }
