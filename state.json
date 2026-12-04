@@ -24613,7 +24613,7 @@
       "notice_id": "physics:article:608370",
       "type": "NEW",
       "detected_at": "2026-12-04T11:42:23.601000+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-04T11:42:23.601000+00:00",
       "title": "关于征集第九届全国大学生网络文化节优秀作品的通知",
       "publish_date": "2026-12-04"
     }
@@ -67012,9 +67012,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-04",
-    "last_success_at": "2026-12-04T10:42:23.723793+00:00",
+    "last_success_at": "2026-12-04T11:42:23.601000+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-04T10:42:23.723793+00:00"
+    "last_attempt_at": "2026-12-04T11:42:23.601000+00:00"
   },
   "incidents": {}
 }
