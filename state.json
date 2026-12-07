@@ -24812,7 +24812,7 @@
       "notice_id": "nkzbb:url:3a8982224b4988c8d7ccdf0601d9134e4f0762496a9aebf13c0ff182dbb75e61",
       "type": "NEW",
       "detected_at": "2026-12-07T10:42:21.970183+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-07T10:42:21.970183+00:00",
       "title": "南开大学文学院情感计算与语言认知实验平台采购项目（NK2026H092N）中标公告",
       "publish_date": "2026-12-07"
     },
@@ -24821,7 +24821,7 @@
       "notice_id": "nkzbb:url:54e7e84aace32e5d12e521fc5f895a92272d759929a85523a86419f8a3e519ea",
       "type": "NEW",
       "detected_at": "2026-12-07T10:42:21.970183+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-07T10:42:21.970183+00:00",
       "title": "南开大学文学院人文元认知神经测试边缘智能实验平台采购项目（NK2026H096N）中标公告",
       "publish_date": "2026-12-07"
     },
@@ -24830,7 +24830,7 @@
       "notice_id": "nkzbb:url:d016c31f33eaec8bc7107dd0d3e3494fa0913c465f954d0c60850e8305a0f311",
       "type": "NEW",
       "detected_at": "2026-12-07T10:42:21.970183+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-07T10:42:21.970183+00:00",
       "title": "南开大学文学院人文互动高密度多模态脑功能超扫描平台采购项目（项目编号：NK2026H094N）更正公告",
       "publish_date": "2026-12-07"
     }
@@ -67229,9 +67229,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-07",
-    "last_success_at": "2026-12-07T09:42:20.209977+00:00",
+    "last_success_at": "2026-12-07T10:42:21.970183+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-07T09:42:20.209977+00:00"
+    "last_attempt_at": "2026-12-07T10:42:21.970183+00:00"
   },
   "incidents": {}
 }
