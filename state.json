@@ -24740,7 +24740,7 @@
       "notice_id": "physics:article:608477",
       "type": "NEW",
       "detected_at": "2026-12-07T09:42:20.209977+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-07T09:42:20.209977+00:00",
       "title": "2025级“严济慈物理学英才班”招生通知",
       "publish_date": "2026-12-07"
     }
@@ -67139,9 +67139,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-07",
-    "last_success_at": "2026-12-07T06:42:21.435963+00:00",
+    "last_success_at": "2026-12-07T09:42:20.209977+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-07T06:42:21.435963+00:00"
+    "last_attempt_at": "2026-12-07T09:42:20.209977+00:00"
   },
   "incidents": {}
 }
