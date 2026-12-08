@@ -24911,7 +24911,7 @@
       "notice_id": "nkzbb:url:a9c822ac8feae1a48d45883c70e3293bbec3df6c5eb43eaaff877af39b07ddda",
       "type": "NEW",
       "detected_at": "2026-12-08T09:42:25.149020+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-08T09:42:25.149020+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（四期）（NK2026Z009）包四终止公告",
       "publish_date": "2026-12-08"
     },
@@ -24920,7 +24920,7 @@
       "notice_id": "nkzbb:url:99134af1ed2006aabcf49d446789af2dd4859ca2f6f4a35d9144cdf5c9167ff7",
       "type": "NEW",
       "detected_at": "2026-12-08T09:42:25.149020+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-08T09:42:25.149020+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（四期）（NK2026Z009）成交公告",
       "publish_date": "2026-12-08"
     }
@@ -67319,9 +67319,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-08",
-    "last_success_at": "2026-12-08T07:42:22.179182+00:00",
+    "last_success_at": "2026-12-08T09:42:25.149020+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-08T07:42:22.179182+00:00"
+    "last_attempt_at": "2026-12-08T09:42:25.149020+00:00"
   },
   "incidents": {}
 }
