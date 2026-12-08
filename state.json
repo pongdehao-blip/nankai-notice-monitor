@@ -24860,7 +24860,7 @@
       "notice_id": "jwc:article:608546",
       "type": "NEW",
       "detected_at": "2026-12-08T07:42:22.179182+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-08T07:42:22.179182+00:00",
       "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
       "publish_date": "2026-12-08"
     }
@@ -67258,10 +67258,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-07",
-    "last_success_at": "2026-12-07T10:42:21.970183+00:00",
+    "last_success_date": "2026-12-08",
+    "last_success_at": "2026-12-08T07:42:22.179182+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-07T10:42:21.970183+00:00"
+    "last_attempt_at": "2026-12-08T07:42:22.179182+00:00"
   },
   "incidents": {}
 }
