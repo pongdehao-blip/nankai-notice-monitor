@@ -24950,7 +24950,7 @@
       "notice_id": "nkzbb:url:0a0c86634232caf129f9dd59650863b5da6064b363c08ec61aae995ae3ba9ffa",
       "type": "NEW",
       "detected_at": "2026-12-08T10:42:20.762431+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-08T10:42:20.762431+00:00",
       "title": "南开大学八里台校区一食堂调压站燃气管道切改工程(NK2026G052)成交公告",
       "publish_date": "2026-12-08"
     }
@@ -67349,9 +67349,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-08",
-    "last_success_at": "2026-12-08T09:42:25.149020+00:00",
+    "last_success_at": "2026-12-08T10:42:20.762431+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-08T09:42:25.149020+00:00"
+    "last_attempt_at": "2026-12-08T10:42:20.762431+00:00"
   },
   "incidents": {}
 }
