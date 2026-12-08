@@ -25001,7 +25001,7 @@
       "notice_id": "nkzbb:url:e9f6c7ab14e2dd1faf2664cbac8d527f940f9e770ba50b13fd05cc264645f0af",
       "type": "NEW",
       "detected_at": "2026-12-08T11:42:22.399143+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-08T11:42:22.399143+00:00",
       "title": "南开大学文学院人文虚拟情景团体交互实验平台采购项目（NK2026H095N）中标公告",
       "publish_date": "2026-12-08"
     },
@@ -25010,7 +25010,7 @@
       "notice_id": "nkzbb:url:eccb920c5f3831444e486ee4cf3d21fde3a312946e1bf5b7c286b94e48cd2686",
       "type": "NEW",
       "detected_at": "2026-12-08T11:42:22.399143+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-08T11:42:22.399143+00:00",
       "title": "南开大学附属小学计算机服务器采购项目（NK2026H099N）中标公告",
       "publish_date": "2026-12-08"
     }
@@ -67409,9 +67409,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-08",
-    "last_success_at": "2026-12-08T10:42:20.762431+00:00",
+    "last_success_at": "2026-12-08T11:42:22.399143+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-08T10:42:20.762431+00:00"
+    "last_attempt_at": "2026-12-08T11:42:22.399143+00:00"
   },
   "incidents": {}
 }
