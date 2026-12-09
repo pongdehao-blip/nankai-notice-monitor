@@ -25100,7 +25100,7 @@
       "notice_id": "nkzbb:url:1a464517a7034d2fbb2f9d3df78bb8a0430e9d43b4d19eeeb85a6e1a4e757511",
       "type": "NEW",
       "detected_at": "2026-12-09T01:42:34.605356+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-09T01:42:34.605356+00:00",
       "title": "南开大学后勤服务处留学生宿舍物业服务采购项目（NK2026F085）更正公告",
       "publish_date": "2026-12-09"
     }
@@ -67498,10 +67498,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-08",
-    "last_success_at": "2026-12-08T12:42:21.217576+00:00",
+    "last_success_date": "2026-12-09",
+    "last_success_at": "2026-12-09T01:42:34.605356+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-08T12:42:21.217576+00:00"
+    "last_attempt_at": "2026-12-09T01:42:34.605356+00:00"
   },
   "incidents": {}
 }
