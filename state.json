@@ -25181,7 +25181,7 @@
       "notice_id": "nkzbb:url:8ffbcef4c08ec6fe0da22d2a30d688a2cfea65a15fcbe5bc912429ecd9f6e4a9",
       "type": "NEW",
       "detected_at": "2026-12-09T06:42:32.806064+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-09T06:42:32.806064+00:00",
       "title": "南开大学心理中心多模态认知评估与干预一体化科研平台采购项目（NK2026H103N）公开招标公告",
       "publish_date": "2026-12-09"
     },
@@ -25190,7 +25190,7 @@
       "notice_id": "nkzbb:url:c0f406c1438403648c8fc677b1143cad9603e4b2baa8bd52fe36c36d542e1134",
       "type": "NEW",
       "detected_at": "2026-12-09T06:42:32.806064+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-09T06:42:32.806064+00:00",
       "title": "南开大学陈省身数学研究所AI一体机采购项目（NK2026H102N）采购公告",
       "publish_date": "2026-12-09"
     }
@@ -67589,9 +67589,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-09",
-    "last_success_at": "2026-12-09T03:42:22.468281+00:00",
+    "last_success_at": "2026-12-09T06:42:32.806064+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-09T03:42:22.468281+00:00"
+    "last_attempt_at": "2026-12-09T06:42:32.806064+00:00"
   },
   "incidents": {}
 }
