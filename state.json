@@ -25241,7 +25241,7 @@
       "notice_id": "nkzbb:url:f6c423f26905f04956a999ed57d60852c1ef58d780dae407f3162908d507e785",
       "type": "NEW",
       "detected_at": "2026-12-09T12:42:22.061121+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-09T12:42:22.061121+00:00",
       "title": "南开大学文学院全域智算空间多模态虚实融合系统采购项目（NK2026H097N）中标公告",
       "publish_date": "2026-12-09"
     },
@@ -25250,7 +25250,7 @@
       "notice_id": "nkzbb:url:9979d1f4ad1eeb70fe70e590285ae842b93d1c9c7d1edb1fe630237cf6faabf0",
       "type": "NEW",
       "detected_at": "2026-12-09T12:42:22.061121+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-09T12:42:22.061121+00:00",
       "title": "南开大学文学院虚拟实景3D融合制作系统采购项目（NK2026H098N）中标公告",
       "publish_date": "2026-12-09"
     }
@@ -67649,9 +67649,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-09",
-    "last_success_at": "2026-12-09T06:42:32.806064+00:00",
+    "last_success_at": "2026-12-09T12:42:22.061121+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-09T06:42:32.806064+00:00"
+    "last_attempt_at": "2026-12-09T12:42:22.061121+00:00"
   },
   "incidents": {}
 }
