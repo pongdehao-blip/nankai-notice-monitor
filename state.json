@@ -25525,7 +25525,7 @@
       "notice_id": "physics:article:608726",
       "type": "NEW",
       "detected_at": "2026-12-10T06:42:30.662455+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-10T06:42:30.662455+00:00",
       "title": "2026年天津市大学生创新创业奖学金推荐通知",
       "publish_date": "2026-12-10"
     },
@@ -25534,7 +25534,7 @@
       "notice_id": "physics:article:608678",
       "type": "NEW",
       "detected_at": "2026-12-10T06:42:30.662455+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-10T06:42:30.662455+00:00",
       "title": "2027年第一批次“申请-考核”制博士研究生综合考核结果公示",
       "publish_date": "2026-12-10"
     }
@@ -67933,9 +67933,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-10",
-    "last_success_at": "2026-12-10T01:42:23.954210+00:00",
+    "last_success_at": "2026-12-10T06:42:30.662455+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-10T01:42:23.954210+00:00"
+    "last_attempt_at": "2026-12-10T06:42:30.662455+00:00"
   },
   "incidents": {}
 }
