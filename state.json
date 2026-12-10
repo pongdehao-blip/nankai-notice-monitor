@@ -25564,7 +25564,7 @@
       "notice_id": "nkzbb:url:4ee93fa91a4a40de47398db1a4f2e566c149971420326fb53a4a379046a95e0a",
       "type": "NEW",
       "detected_at": "2026-12-10T10:42:28.204885+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-10T10:42:28.204885+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（八期）（NK2026Z012）更正公告",
       "publish_date": "2026-12-10"
     }
@@ -67963,9 +67963,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-10",
-    "last_success_at": "2026-12-10T06:42:30.662455+00:00",
+    "last_success_at": "2026-12-10T10:42:28.204885+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-10T06:42:30.662455+00:00"
+    "last_attempt_at": "2026-12-10T10:42:28.204885+00:00"
   },
   "incidents": {}
 }
