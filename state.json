@@ -25684,7 +25684,7 @@
       "notice_id": "nkzbb:url:73632a387de55f0ae65e525768aed6e55b32d7874cd87d8469b6db2e68bd5574",
       "type": "NEW",
       "detected_at": "2026-12-11T10:42:24.761924+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-11T10:42:24.761924+00:00",
       "title": "南开大学津南校区基建项目（学生公寓、学三食堂、基础研究）临时供电工程（NK2026G059）竞争性磋商公告",
       "publish_date": "2026-12-11"
     }
@@ -68083,9 +68083,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-11",
-    "last_success_at": "2026-12-11T09:42:23.833964+00:00",
+    "last_success_at": "2026-12-11T10:42:24.761924+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-11T09:42:23.833964+00:00"
+    "last_attempt_at": "2026-12-11T10:42:24.761924+00:00"
   },
   "incidents": {}
 }
