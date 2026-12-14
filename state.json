@@ -25864,7 +25864,7 @@
       "notice_id": "nkzbb:url:81c4dff9347b473ba7a49ae41c893ee3b37e8234cbdde13b5301aa8aa2156846",
       "type": "NEW",
       "detected_at": "2026-12-14T13:42:23.290984+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-14T13:42:23.290984+00:00",
       "title": "南开大学津南校区学生第三食堂项目施工（NK2026G048）招标公告",
       "publish_date": "2026-12-14"
     }
@@ -68263,9 +68263,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-14",
-    "last_success_at": "2026-12-14T10:42:20.891015+00:00",
+    "last_success_at": "2026-12-14T13:42:23.290984+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-14T10:42:20.891015+00:00"
+    "last_attempt_at": "2026-12-14T13:42:23.290984+00:00"
   },
   "incidents": {}
 }
