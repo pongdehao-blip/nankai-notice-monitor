@@ -25765,7 +25765,7 @@
       "notice_id": "nkzbb:url:41db3fe355b215f67b06aabd5876c29e58c713887030efe1eee838f030043779",
       "type": "NEW",
       "detected_at": "2026-12-14T09:42:22.780984+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-14T09:42:22.780984+00:00",
       "title": "南开大学附属小学学生桌椅采购项目（NK2026H106N）采购公告",
       "publish_date": "2026-12-14"
     },
@@ -25774,7 +25774,7 @@
       "notice_id": "nkzbb:url:460e4577a078ad1630cdb3aa8be4b958302d4cad5862d87c5269141b2661475f",
       "type": "NEW",
       "detected_at": "2026-12-14T09:42:22.780984+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-14T09:42:22.780984+00:00",
       "title": "南开大学后勤服务处留学生宿舍物业服务采购项目（NK2026F085）结果公告",
       "publish_date": "2026-12-14"
     }
@@ -68173,9 +68173,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-14",
-    "last_success_at": "2026-12-14T08:42:21.519751+00:00",
+    "last_success_at": "2026-12-14T09:42:22.780984+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-14T08:42:21.519751+00:00"
+    "last_attempt_at": "2026-12-14T09:42:22.780984+00:00"
   },
   "incidents": {}
 }
