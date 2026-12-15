@@ -25901,7 +25901,7 @@
       "notice_id": "jwc:article:609061",
       "type": "NEW",
       "detected_at": "2026-12-15T01:42:23.049562+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-15T01:42:23.049562+00:00",
       "title": "南开大学2026-2027学年第二学期本科生选课通知",
       "publish_date": "2026-12-15"
     }
@@ -68299,10 +68299,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-14",
-    "last_success_at": "2026-12-14T13:42:23.290984+00:00",
+    "last_success_date": "2026-12-15",
+    "last_success_at": "2026-12-15T01:42:23.049562+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-14T13:42:23.290984+00:00"
+    "last_attempt_at": "2026-12-15T01:42:23.049562+00:00"
   },
   "incidents": {}
 }
