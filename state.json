@@ -26141,7 +26141,7 @@
       "notice_id": "nkzbb:url:61bc36ef7efe1c02c146b6dfe2a2edebff698259edc9b57ece056bd0a5011863",
       "type": "NEW",
       "detected_at": "2026-12-17T09:42:27.958646+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-17T09:42:27.958646+00:00",
       "title": "南开大学八里台校区2026年生活服务配套项目（一期）(NK2026Z014)更正公告",
       "publish_date": "2026-12-17"
     }
@@ -68540,9 +68540,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-17",
-    "last_success_at": "2026-12-17T08:42:23.265230+00:00",
+    "last_success_at": "2026-12-17T09:42:27.958646+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-17T08:42:23.265230+00:00"
+    "last_attempt_at": "2026-12-17T09:42:27.958646+00:00"
   },
   "incidents": {}
 }
