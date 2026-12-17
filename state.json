@@ -68449,19 +68449,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-16",
-    "last_success_at": "2026-12-16T09:42:21.890039+00:00",
+    "last_success_date": "2026-12-17",
+    "last_success_at": "2026-12-17T02:42:28.389817+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-16T09:42:21.890039+00:00"
+    "last_attempt_at": "2026-12-17T02:42:28.389817+00:00"
   },
-  "incidents": {
-    "J01:HTTP_ERROR": {
-      "source_id": "J01",
-      "status": "HTTP_ERROR",
-      "first_at": "2026-12-17T02:42:28.389817+00:00",
-      "last_at": "2026-12-17T02:42:28.389817+00:00",
-      "count": 1,
-      "recovered_at": null
-    }
-  }
+  "incidents": {}
 }
