@@ -26312,7 +26312,7 @@
       "notice_id": "nkzbb:url:dedf13ab778fecd7d1c07436751d198ae7b959c64768a60debcd9392dcaac2b5",
       "type": "NEW",
       "detected_at": "2026-12-21T12:42:31.518314+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-21T12:42:31.518314+00:00",
       "title": "南开大学工会2027年教职工春节福利（米面油）采购项目（NK2026H101N）终止公告",
       "publish_date": "2026-12-21"
     },
@@ -26321,7 +26321,7 @@
       "notice_id": "nkzbb:url:d17aef02b71a077ba2c7f27ceebf582afe91a1d14a392fb0528daf4eabc09a74",
       "type": "NEW",
       "detected_at": "2026-12-21T12:42:31.518314+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-21T12:42:31.518314+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（九期）（NK2026Z015）成交公告",
       "publish_date": "2026-12-21"
     }
@@ -68720,9 +68720,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-21",
-    "last_success_at": "2026-12-21T10:42:28.654830+00:00",
+    "last_success_at": "2026-12-21T12:42:31.518314+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-21T10:42:28.654830+00:00"
+    "last_attempt_at": "2026-12-21T12:42:31.518314+00:00"
   },
   "incidents": {}
 }
