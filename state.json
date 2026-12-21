@@ -26261,7 +26261,7 @@
       "notice_id": "nkzbb:url:d2e81a11df0bca89797bc8bc03554d1cddf87c47f03df9142294b50eb2ecfcd3",
       "type": "NEW",
       "detected_at": "2026-12-21T10:42:28.654830+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-21T10:42:28.654830+00:00",
       "title": "南开大学人事处职称类同行专家评审项目（NK2026F086）采购公告",
       "publish_date": "2026-12-21"
     }
@@ -68660,9 +68660,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-21",
-    "last_success_at": "2026-12-21T05:42:26.085991+00:00",
+    "last_success_at": "2026-12-21T10:42:28.654830+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-21T05:42:26.085991+00:00"
+    "last_attempt_at": "2026-12-21T10:42:28.654830+00:00"
   },
   "incidents": {}
 }
