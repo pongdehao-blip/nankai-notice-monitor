@@ -68719,19 +68719,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-21",
-    "last_success_at": "2026-12-21T12:42:31.518314+00:00",
+    "last_success_date": "2026-12-22",
+    "last_success_at": "2026-12-22T01:42:27.356614+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-21T12:42:31.518314+00:00"
+    "last_attempt_at": "2026-12-22T01:42:27.356614+00:00"
   },
-  "incidents": {
-    "J07:PARSE_ERROR": {
-      "source_id": "J07",
-      "status": "PARSE_ERROR",
-      "first_at": "2026-12-22T01:42:27.356614+00:00",
-      "last_at": "2026-12-22T01:42:27.356614+00:00",
-      "count": 1,
-      "recovered_at": null
-    }
-  }
+  "incidents": {}
 }
