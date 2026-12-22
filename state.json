@@ -26492,7 +26492,7 @@
       "notice_id": "nkzbb:url:772f193151705e753eb8fa44254bdf39b0dc6f432531cd11d39e2d4875d02660",
       "type": "NEW",
       "detected_at": "2026-12-22T10:42:27.661871+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-22T10:42:27.661871+00:00",
       "title": "南开大学工会2027年教职工春节福利（米面油）采购项目（第二次）(NK2026H101N)采购公告",
       "publish_date": "2026-12-22"
     },
@@ -26501,7 +26501,7 @@
       "notice_id": "nkzbb:url:e837f1dd9c7f47679d38a39aabb3da4abfb22ab0a1c71dc6a5bb2bc2a006eb80",
       "type": "NEW",
       "detected_at": "2026-12-22T10:42:27.661871+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-22T10:42:27.661871+00:00",
       "title": "南开大学后勤服务处津南校区学生公寓(一期)、学生公寓(二期)及学生第三食堂场地现有苗木迁移工程（NK2026G061）公开招标公告",
       "publish_date": "2026-12-22"
     }
@@ -68900,9 +68900,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-22",
-    "last_success_at": "2026-12-22T09:42:30.961051+00:00",
+    "last_success_at": "2026-12-22T10:42:27.661871+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-22T09:42:30.961051+00:00"
+    "last_attempt_at": "2026-12-22T10:42:27.661871+00:00"
   },
   "incidents": {}
 }
