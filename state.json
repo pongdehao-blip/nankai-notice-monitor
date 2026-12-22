@@ -26432,7 +26432,7 @@
       "notice_id": "nkzbb:url:af7a2e96fe34b49ac3cef022b9b00d4060b8644a74d03b23c00a9a31025bd97b",
       "type": "NEW",
       "detected_at": "2026-12-22T09:42:30.961051+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-22T09:42:30.961051+00:00",
       "title": "南开大学津南校区基建项目（学生公寓、学三食堂、基础研究）临时供电工程（NK2026G059）更正公告",
       "publish_date": "2026-12-22"
     },
@@ -26441,7 +26441,7 @@
       "notice_id": "nkzbb:url:58b0e0d1bbc2034c7d0cc15e0f662cf37262f947d4a8e60aedea5526517d474d",
       "type": "NEW",
       "detected_at": "2026-12-22T09:42:30.961051+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-22T09:42:30.961051+00:00",
       "title": "南开大学附属小学学生桌椅采购项目（NK2026H106N）结果公告",
       "publish_date": "2026-12-22"
     }
@@ -68840,9 +68840,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-22",
-    "last_success_at": "2026-12-22T03:42:27.024971+00:00",
+    "last_success_at": "2026-12-22T09:42:30.961051+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-22T03:42:27.024971+00:00"
+    "last_attempt_at": "2026-12-22T09:42:30.961051+00:00"
   },
   "incidents": {}
 }
