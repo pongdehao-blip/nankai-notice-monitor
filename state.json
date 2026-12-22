@@ -26372,7 +26372,7 @@
       "notice_id": "physics:article:609487",
       "type": "NEW",
       "detected_at": "2026-12-22T03:42:27.024971+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-22T03:42:27.024971+00:00",
       "title": "【“开悟” 物理前沿讲座 （第242期）】量子密钥分发的实用化研究：从远距离到多用户",
       "publish_date": "2026-12-22"
     },
@@ -26381,7 +26381,7 @@
       "notice_id": "physics:article:609489",
       "type": "NEW",
       "detected_at": "2026-12-22T03:42:27.024971+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-22T03:42:27.024971+00:00",
       "title": "【“开悟” 物理前沿讲座 （第243期）】Critical Topology: A New Perspective for Phase Transitions",
       "publish_date": "2026-12-22"
     }
@@ -68780,9 +68780,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-22",
-    "last_success_at": "2026-12-22T01:42:27.356614+00:00",
+    "last_success_at": "2026-12-22T03:42:27.024971+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-22T01:42:27.356614+00:00"
+    "last_attempt_at": "2026-12-22T03:42:27.024971+00:00"
   },
   "incidents": {}
 }
