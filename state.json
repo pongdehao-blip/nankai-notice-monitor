@@ -26628,7 +26628,7 @@
       "notice_id": "nkzbb:url:4a16a971391197d052635c5728fef9c912dad0b3ab402206d8433a6ad8d857b2",
       "type": "NEW",
       "detected_at": "2026-12-23T13:42:30.629070+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-23T13:42:30.629070+00:00",
       "title": "南开大学心理健康教育中心心理健康与社会行为数智实验平台采购项目（NK2026H108N）招标公告",
       "publish_date": "2026-12-23"
     }
@@ -69027,9 +69027,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-23",
-    "last_success_at": "2026-12-23T09:42:25.272317+00:00",
+    "last_success_at": "2026-12-23T13:42:30.629070+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-23T09:42:25.272317+00:00"
+    "last_attempt_at": "2026-12-23T13:42:30.629070+00:00"
   },
   "incidents": {}
 }
