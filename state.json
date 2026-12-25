@@ -26838,7 +26838,7 @@
       "notice_id": "physics:article:609783",
       "type": "NEW",
       "detected_at": "2026-12-25T10:42:27.020730+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-25T10:42:27.020730+00:00",
       "title": "关于开展2026-2027学年寒假天津市大学生实习“扬帆计划”工作的提示",
       "publish_date": "2026-12-25"
     }
@@ -69237,9 +69237,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-25",
-    "last_success_at": "2026-12-25T09:42:24.339391+00:00",
+    "last_success_at": "2026-12-25T10:42:27.020730+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-25T09:42:24.339391+00:00"
+    "last_attempt_at": "2026-12-25T10:42:27.020730+00:00"
   },
   "incidents": {}
 }
