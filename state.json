@@ -26889,7 +26889,7 @@
       "notice_id": "nkzbb:url:f129c3f305e9a592757888be84360cf2b1504e022886759efa9c705b003ae9f1",
       "type": "NEW",
       "detected_at": "2026-12-25T12:42:29.083521+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-25T12:42:29.083521+00:00",
       "title": "南开大学津南校区学生第三食堂项目监理（NK2026F082）评标结果公示",
       "publish_date": "2026-12-25"
     },
@@ -26898,7 +26898,7 @@
       "notice_id": "nkzbb:url:ecb1d8be7f3c6da222ba702276eb0dc9dc76909fe38909437caa4f9049767170",
       "type": "NEW",
       "detected_at": "2026-12-25T12:42:29.083521+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-25T12:42:29.083521+00:00",
       "title": "南开大学津南校区学生公寓（二期）监理（NK2026F081）评标结果公示",
       "publish_date": "2026-12-25"
     }
@@ -69297,9 +69297,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-25",
-    "last_success_at": "2026-12-25T10:42:27.020730+00:00",
+    "last_success_at": "2026-12-25T12:42:29.083521+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-25T10:42:27.020730+00:00"
+    "last_attempt_at": "2026-12-25T12:42:29.083521+00:00"
   },
   "incidents": {}
 }
