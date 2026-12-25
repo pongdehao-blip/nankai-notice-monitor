@@ -26799,7 +26799,7 @@
       "notice_id": "physics:article:609779",
       "type": "NEW",
       "detected_at": "2026-12-25T09:42:24.339391+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-25T09:42:24.339391+00:00",
       "title": "关于开展南开大学2027年寒假社会实践活动的通知",
       "publish_date": "2026-12-25"
     },
@@ -26808,7 +26808,7 @@
       "notice_id": "nkzbb:url:060db2a255972f5e9b60b09ce8e09aab84152ce7e98deacaadd3595b6c2b6be1",
       "type": "NEW",
       "detected_at": "2026-12-25T09:42:24.339391+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-25T09:42:24.339391+00:00",
       "title": "南开大学八里台校区老图书馆配套电力设施工程（NK2026G056）磋商公告",
       "publish_date": "2026-12-25"
     }
@@ -69207,9 +69207,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-25",
-    "last_success_at": "2026-12-25T08:42:26.990780+00:00",
+    "last_success_at": "2026-12-25T09:42:24.339391+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-25T08:42:26.990780+00:00"
+    "last_attempt_at": "2026-12-25T09:42:24.339391+00:00"
   },
   "incidents": {}
 }
