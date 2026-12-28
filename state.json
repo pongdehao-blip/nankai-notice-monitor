@@ -26958,7 +26958,7 @@
       "notice_id": "physics:article:609856",
       "type": "NEW",
       "detected_at": "2026-12-28T07:42:29.270361+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-28T07:42:29.270361+00:00",
       "title": "2025-2026学年度物理科学学院推荐本科市级先进个人评选工作",
       "publish_date": "2026-12-28"
     }
@@ -69357,9 +69357,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-28",
-    "last_success_at": "2026-12-28T04:42:31.380026+00:00",
+    "last_success_at": "2026-12-28T07:42:29.270361+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-28T04:42:31.380026+00:00"
+    "last_attempt_at": "2026-12-28T07:42:29.270361+00:00"
   },
   "incidents": {}
 }
