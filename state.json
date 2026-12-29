@@ -27048,7 +27048,7 @@
       "notice_id": "nkzbb:url:d57db6ab56e8e592cc9e102d89e88c04aee66b4154bbeb2510170dc396214553",
       "type": "NEW",
       "detected_at": "2026-12-29T14:42:27.898458+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-29T14:42:27.898458+00:00",
       "title": "南开大学津南校区2026年生活服务配套项目（十期）（NK2026Z016）公开招租公告",
       "publish_date": "2026-12-29"
     }
@@ -69447,9 +69447,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-29",
-    "last_success_at": "2026-12-29T01:42:28.595034+00:00",
+    "last_success_at": "2026-12-29T14:42:27.898458+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-29T01:42:28.595034+00:00"
+    "last_attempt_at": "2026-12-29T14:42:27.898458+00:00"
   },
   "incidents": {}
 }
