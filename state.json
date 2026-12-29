@@ -27018,7 +27018,7 @@
       "notice_id": "nkzbb:url:59eb7dc7a3915747cea1a5c94cacf9e925c2ddd7ba3e9dca8f0f19ab8c8a6ce2",
       "type": "NEW",
       "detected_at": "2026-12-29T01:42:28.595034+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-29T01:42:28.595034+00:00",
       "title": "南开大学化学学院核磁质谱液氦采购项目（NK2026H105W）结果公告",
       "publish_date": "2026-12-29"
     }
@@ -69417,9 +69417,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-29",
-    "last_success_at": "2026-12-28T18:42:30.104691+00:00",
+    "last_success_at": "2026-12-29T01:42:28.595034+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-28T18:42:30.104691+00:00"
+    "last_attempt_at": "2026-12-29T01:42:28.595034+00:00"
   },
   "incidents": {}
 }
