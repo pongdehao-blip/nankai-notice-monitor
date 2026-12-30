@@ -27078,7 +27078,7 @@
       "notice_id": "nkzbb:url:1758594ee13d67d7221a500329be14514cd61686e00b8dd714702842e87956c0",
       "type": "NEW",
       "detected_at": "2026-12-30T01:42:29.376209+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-30T01:42:29.376209+00:00",
       "title": "南开大学津南校区学生公寓（一期）监理服务（NK2026F083）1标段评标结果公示",
       "publish_date": "2026-12-30"
     }
@@ -69476,10 +69476,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-29",
-    "last_success_at": "2026-12-29T14:42:27.898458+00:00",
+    "last_success_date": "2026-12-30",
+    "last_success_at": "2026-12-30T01:42:29.376209+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-29T14:42:27.898458+00:00"
+    "last_attempt_at": "2026-12-30T01:42:29.376209+00:00"
   },
   "incidents": {}
 }
