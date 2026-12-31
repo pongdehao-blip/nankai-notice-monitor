@@ -27258,7 +27258,7 @@
       "notice_id": "nkzbb:url:297ee38169432f998405cdd7942edea56ae3f47d72fdff0a0673e6d173997dc4",
       "type": "NEW",
       "detected_at": "2026-12-31T14:42:25.056151+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-31T14:42:25.056151+00:00",
       "title": "南开大学八里台校区伯苓楼及综合实验楼报告厅、多功能厅音视频智能化设备采购项目（NK2026H110N）招标公告",
       "publish_date": "2026-12-31"
     }
@@ -69657,9 +69657,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-31",
-    "last_success_at": "2026-12-31T09:42:23.744707+00:00",
+    "last_success_at": "2026-12-31T14:42:25.056151+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-31T09:42:23.744707+00:00"
+    "last_attempt_at": "2026-12-31T14:42:25.056151+00:00"
   },
   "incidents": {}
 }
