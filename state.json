@@ -27108,7 +27108,7 @@
       "notice_id": "jwc:article:610505",
       "type": "NEW",
       "detected_at": "2026-12-31T02:42:29.396023+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-31T02:42:29.396023+00:00",
       "title": "关于举办南开大学第七届教师教学创新大赛的补充通知",
       "publish_date": "2026-12-31"
     }
@@ -69506,10 +69506,10 @@
     }
   ],
   "delivery": {
-    "last_success_date": "2026-12-30",
-    "last_success_at": "2026-12-30T01:42:29.376209+00:00",
+    "last_success_date": "2026-12-31",
+    "last_success_at": "2026-12-31T02:42:29.396023+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-30T01:42:29.376209+00:00"
+    "last_attempt_at": "2026-12-31T02:42:29.396023+00:00"
   },
   "incidents": {}
 }
