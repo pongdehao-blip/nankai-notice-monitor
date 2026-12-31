@@ -27189,7 +27189,7 @@
       "notice_id": "nkzbb:url:b4953281c34d805baac9b4e7c4f91055c6008484e982a31f2ecc12f984cffdd2",
       "type": "NEW",
       "detected_at": "2026-12-31T07:42:26.600605+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-31T07:42:26.600605+00:00",
       "title": "南开大学心理中心认知神经实验平台采购项目（NK2026H104N）中标公告",
       "publish_date": "2026-12-31"
     },
@@ -27198,7 +27198,7 @@
       "notice_id": "nkzbb:url:11bd7652185e2c849857e5705a767722299f330b0c53943bf92797fb5f0a19c1",
       "type": "NEW",
       "detected_at": "2026-12-31T07:42:26.600605+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-31T07:42:26.600605+00:00",
       "title": "南开大学心理中心多模态认知评估与干预一体化科研平台采购项目（NK2026H103N）中标公告",
       "publish_date": "2026-12-31"
     }
@@ -69597,9 +69597,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-31",
-    "last_success_at": "2026-12-31T03:42:30.327581+00:00",
+    "last_success_at": "2026-12-31T07:42:26.600605+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-31T03:42:30.327581+00:00"
+    "last_attempt_at": "2026-12-31T07:42:26.600605+00:00"
   },
   "incidents": {}
 }
