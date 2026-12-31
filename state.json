@@ -27228,7 +27228,7 @@
       "notice_id": "nkzbb:url:703493e0418359fdf5573c183aa74eb6b1ae2995a234fb6eed7e7cf42d62cb46",
       "type": "NEW",
       "detected_at": "2026-12-31T09:42:23.744707+00:00",
-      "reported_at": null,
+      "reported_at": "2026-12-31T09:42:23.744707+00:00",
       "title": "南开大学生命科学学院300kV冷冻电镜数据收集服务采购项目（NK2026F092）采购公告",
       "publish_date": "2026-12-31"
     }
@@ -69627,9 +69627,9 @@
   ],
   "delivery": {
     "last_success_date": "2026-12-31",
-    "last_success_at": "2026-12-31T07:42:26.600605+00:00",
+    "last_success_at": "2026-12-31T09:42:23.744707+00:00",
     "last_error": null,
-    "last_attempt_at": "2026-12-31T07:42:26.600605+00:00"
+    "last_attempt_at": "2026-12-31T09:42:23.744707+00:00"
   },
   "incidents": {}
 }
